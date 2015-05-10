@@ -1,6 +1,6 @@
-Abstract:  
+###Abstract###  
+Online reviews have been an important source for users to select products or service providers. Yelp is one of the most popular websites for customers to review, including both text of opinion and stars rating. The 2015 Yelp Dataset Challenge provided 1.6M reviews and 500K tips by 366K users for 61K businesses, 481K business attributes, e.g., hours, parking availability, ambience and etc. This project aims to predict the rating from the review text and extract opinion from the text, using different machine learning method including naive bayes, logistic regression and deep learning. Deep learning using Google Word2Vec shows great power in sentiment analysis.   
 
-Data:  
+Data:   
 
 Method:  
-
