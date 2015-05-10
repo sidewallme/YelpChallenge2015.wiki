@@ -7,10 +7,8 @@ ___
 SentiYelp collects 1.6M reviews with ratings. The business attributes of the reviews are also collected from the business attributes dataset. Reviews are in pure text format and ratings range from 1 to 5. SentiYelp set 1-3 as 0, indicating negative sentiment, while 4-5 as 1, indication positive sentiment.  
 
 ___
-###Method  
-##### Naive Bayes
-
-##### Logistic Regression  
+### Naive Bayes
+##### Method
 
 ##### Hierarchical softmax (skip-gram)  
 Word2vec, published by Google in 2013, is a neural network implementation that learns distributed representations for words. It produces word vectors with intriguing characteristics. Words with similar meanings appear in clusters, and clusters are spaced such that some word relationships, such as analogies, can be reproduced using vector math. distributed word vectors.  
