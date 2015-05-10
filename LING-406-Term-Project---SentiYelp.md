@@ -8,11 +8,11 @@ SentiYelp collects 1.6M reviews with ratings. The business attributes of the rev
 
 ___
 ###Method  
-#### Naive Bayes
+##### Naive Bayes
 
-#### Logistic Regression  
+##### Logistic Regression  
 
-#### Hierarchical softmax (skip-gram)  
+##### Hierarchical softmax (skip-gram)  
 Word2vec, published by Google in 2013, is a neural network implementation that learns distributed representations for words. It produces word vectors with intriguing characteristics. Words with similar meanings appear in clusters, and clusters are spaced such that some word relationships, such as analogies, can be reproduced using vector math. distributed word vectors.  
 
 ___
