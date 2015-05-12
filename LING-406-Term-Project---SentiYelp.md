@@ -10,7 +10,10 @@ ___
 ### Naive Bayes
 ##### Method
 
-##### Hierarchical softmax (skip-gram)  
+##### Analysis  
+![](https://raw.githubusercontent.com/sidewallme/YelpChallenge2015/master/images/wordCloud.png)
+___
+### Hierarchical softmax (skip-gram)  
 Word2vec, published by Google in 2013, is a neural network implementation that learns distributed representations for words. It produces word vectors with intriguing characteristics. Words with similar meanings appear in clusters, and clusters are spaced such that some word relationships, such as analogies, can be reproduced using vector math. distributed word vectors.  
 
 ___
