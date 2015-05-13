@@ -29,7 +29,7 @@ Tf–idf, short for term frequency–inverse document frequency, is a numerical 
 
 Then the model selects features by computing chi-squared stats between each non-negative feature and class. This score can be used to select the n_features features with the highest values for the test chi-squared statistic from X, which must contain only non-negative features such as booleans or frequencies (e.g., term counts in document classification), relative to the classes.  
 
-Accuracy of Tf–idf (with 1000 features) is 0.851252940862  
+Accuracy of pipelining (Tfidf + Kselect + MultinomialNB) is as follows: 
 
 |          | 100 | 500 | 1000 | 1500 | 2000 | 2500 | 3000 |
 |----------|-----|-----|------|------|------|------|------|
