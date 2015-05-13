@@ -9,7 +9,8 @@ SentiYelp collects 1.6M reviews with ratings. The business attributes of the rev
 For each review, all the stop words will be removed. Each sentence will be represented by a sequence of words [w_1, w_2, w_3 ... w_n]  
 ___
 ### Naive Bayes
-##### Method
+##### Method  
+###### Bag of all words
 We use Bag of Words Method to represent a review as a vector of word frequencies.  
 
 The result of simply using bag of all words is of accuracy 0.54498
@@ -19,6 +20,8 @@ The frequentest word in positive review are
 The frequentest word in negative review are  
 
     (u'good', 317379), (u'food', 296661), (u'place', 295586), (u'great', 239369), (u'like', 235237), (u'one', 210150), (u'get', 208836), (u'time', 188772), (u'service', 180765), (u'go', 173233)  
+
+###### Pipelining (Tfidf + Kselect + MultinomialNB)  
 
 ##### Analysis  
 
