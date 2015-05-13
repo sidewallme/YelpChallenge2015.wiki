@@ -15,8 +15,8 @@ ___
 ##### Method  
 ###### Bag of all words
 We use Bag of Words Method to represent a review as a vector of word frequencies.  
-
 The result of simply using bag of all words is of accuracy 0.54498  
+
 The frequentest word in positive review are  
     
     (u'good', 630410), (u'place', 594577), (u'food', 582533), (u'great', 480209), (u'like', 468439), (u'one', 418360), (u'get', 412902), (u'time', 373649), (u'service', 364439), (u'go', 345009)  
