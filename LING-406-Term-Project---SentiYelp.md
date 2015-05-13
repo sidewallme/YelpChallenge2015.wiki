@@ -22,7 +22,7 @@ The frequentest word in negative review are
     (u'good', 317379), (u'food', 296661), (u'place', 295586), (u'great', 239369), (u'like', 235237), (u'one', 210150), (u'get', 208836), (u'time', 188772), (u'service', 180765), (u'go', 173233)  
 
 ###### Pipelining (Tfidf + Kselect + MultinomialNB)  
-
+Tf–idf, short for term frequency–inverse document frequency, is a numerical statistic that is intended to reflect how important a word is to a document in a collection or corpus.[1]  
 ##### Analysis  
 
 ###### Most informative words in Naive Bayes model
@@ -42,3 +42,4 @@ ___
 
 ___
 ### Reference  
+[1] Rajaraman, A.; Ullman, J. D. (2011). "Data Mining". Mining of Massive Datasets (PDF). pp. 1–17. doi:10.1017/CBO9781139058452.002. ISBN 9781139058452.  
