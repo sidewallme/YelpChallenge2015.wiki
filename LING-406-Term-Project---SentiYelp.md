@@ -4,16 +4,19 @@ Online reviews have been an important source for users to select products or ser
 
 ___
 ###Data  
-SentiYelp collects 1.6M reviews with ratings. The business attributes of the reviews are also collected from the business attributes dataset. Reviews are in pure text format and ratings range from 1 to 5. SentiYelp set 1-3 as 0, indicating negative sentiment, while 4-5 as 1, indication positive sentiment.  
+SentiYelp collects 1.6M reviews with ratings. The business attributes of the reviews are also collected from the business attributes dataset. Reviews are in pure text format and ratings range from 1 to 5. 
+#### Pre-processing  
+SentiYelp set 1-3 as 0, indicating negative sentiment, while 4-5 as 1, indication positive sentiment. For each review, all the stop words will be removed. Each sentence will be represented by a sequence of words [w_1, w_2, w_3 ... w_n]  
+#### Training and Testing  
+There are totally 1569264 yelp reviews in our database, of which 523138 are negative reviews and 1046126 positive reviews. We split the data into two sets with a cutoff of 3/4. Training set consists of 1176947 reviews, and testing set consists of 392317 reviews. 392353 of the training reviews are negative reviews and the remaining are positive reviews. 130785 of the testing reviews are negative reviews and the remaining are positive review. So that the ratios of positive/negative reviews are the same in both training and testing.  
 
-For each review, all the stop words will be removed. Each sentence will be represented by a sequence of words [w_1, w_2, w_3 ... w_n]  
 ___
 ### Naive Bayes
 ##### Method  
 ###### Bag of all words
 We use Bag of Words Method to represent a review as a vector of word frequencies.  
 
-The result of simply using bag of all words is of accuracy 0.54498
+The result of simply using bag of all words is of accuracy 0.54498  
 The frequentest word in positive review are  
     
     (u'good', 630410), (u'place', 594577), (u'food', 582533), (u'great', 480209), (u'like', 468439), (u'one', 418360), (u'get', 412902), (u'time', 373649), (u'service', 364439), (u'go', 345009)  
