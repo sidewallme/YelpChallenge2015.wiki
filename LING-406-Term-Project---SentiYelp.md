@@ -22,7 +22,11 @@ The frequentest word in negative review are
     (u'good', 317379), (u'food', 296661), (u'place', 295586), (u'great', 239369), (u'like', 235237), (u'one', 210150), (u'get', 208836), (u'time', 188772), (u'service', 180765), (u'go', 173233)  
 
 ###### Pipelining (Tfidf + Kselect + MultinomialNB)  
-Tf–idf, short for term frequency–inverse document frequency, is a numerical statistic that is intended to reflect how important a word is to a document in a collection or corpus.[1]  
+Tf–idf, short for term frequency–inverse document frequency, is a numerical statistic that is intended to reflect how important a word is to a document in a collection or corpus [1]. A high weight in tf–idf is reached by a high term frequency (in the given document) and a low document frequency of the term in the whole collection of documents; the weights hence tend to filter out common terms. Since the ratio inside the idf's log function is always greater than or equal to 1, the value of idf (and tf-idf) is greater than or equal to 0. As a term appears in more documents, the ratio inside the logarithm approaches 1, bringing the idf and tf-idf closer to 0 [wiki]. Using Td-idf, we can represent the sentence using so-called key words, instead of bag of all possible words.  
+
+Then the model selects features by computing chi-squared stats between each non-negative feature and class. This score can be used to select the n_features features with the highest values for the test chi-squared statistic from X, which must contain only non-negative features such as booleans or frequencies (e.g., term counts in document classification), relative to the classes.  
+
+
 ##### Analysis  
 
 ###### Most informative words in Naive Bayes model
