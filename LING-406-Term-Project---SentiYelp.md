@@ -31,9 +31,9 @@ Then the model selects features by computing chi-squared stats between each non-
 
 Accuracy of Tf–idf (with 1000 features) is 0.851252940862  
 
-|          | 500 | 750 | 1000 | 1250 | 1500 | 1750 | 2000 |
+|          | 100 | 500 | 1000 | 1500 | 2000 | 2500 | 3000 |
 |----------|-----|-----|------|------|------|------|------|
-| Accuracy |     |     |      |      |      |      |      |
+| Accuracy |  0.7109   |  0.7794   |   0.8083   |   0.8181   |   0.8231   |   0.8262   |      |
 
 ##### Analysis  
 
