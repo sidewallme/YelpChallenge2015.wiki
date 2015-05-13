@@ -13,8 +13,12 @@ ___
 We use Bag of Words Method to represent a review as a vector of word frequencies.  
 
 The result of simply using bag of all words is of accuracy 0.54498
-The frequentest word in positive review are (u'good', 630410), (u'place', 594577), (u'food', 582533), (u'great', 480209), (u'like', 468439), (u'one', 418360), (u'get', 412902), (u'time', 373649), (u'service', 364439), (u'go', 345009)  
-The frequentest word in negative review are (u'good', 317379), (u'food', 296661), (u'place', 295586), (u'great', 239369), (u'like', 235237), (u'one', 210150), (u'get', 208836), (u'time', 188772), (u'service', 180765), (u'go', 173233)  
+The frequentest word in positive review are  
+    
+    (u'good', 630410), (u'place', 594577), (u'food', 582533), (u'great', 480209), (u'like', 468439), (u'one', 418360), (u'get', 412902), (u'time', 373649), (u'service', 364439), (u'go', 345009)  
+The frequentest word in negative review are  
+
+    (u'good', 317379), (u'food', 296661), (u'place', 295586), (u'great', 239369), (u'like', 235237), (u'one', 210150), (u'get', 208836), (u'time', 188772), (u'service', 180765), (u'go', 173233)  
 
 ##### Analysis  
 
