@@ -5,9 +5,9 @@ Online reviews have been an important source for users to select products or ser
 ___
 ###Data  
 SentiYelp collects 1.6M reviews with ratings. The business attributes of the reviews are also collected from the business attributes dataset. Reviews are in pure text format and ratings range from 1 to 5. 
-#### Pre-processing  
+##### Pre-processing  
 SentiYelp set 1-3 as 0, indicating negative sentiment, while 4-5 as 1, indication positive sentiment. For each review, all the stop words will be removed. Each sentence will be represented by a sequence of words [w_1, w_2, w_3 ... w_n]  
-#### Training and Testing  
+##### Training and Testing  
 There are totally 1569264 yelp reviews in our database, of which 523138 are negative reviews and 1046126 positive reviews. We split the data into two sets with a cutoff of 3/4. Training set consists of 1176947 reviews, and testing set consists of 392317 reviews. 392353 of the training reviews are negative reviews and the remaining are positive reviews. 130785 of the testing reviews are negative reviews and the remaining are positive review. So that the ratios of positive/negative reviews are the same in both training and testing.  
 
 ___
